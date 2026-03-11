@@ -1941,7 +1941,7 @@ static void update_rq_clock_task(struct rq *rq, s64 delta)
 #include "sched_fair.c"
 #include "sched_rt.c"
 #include "sched_autogroup.c"
-#include "sched_deadline_hy345.c" //added
+#include "sched_ltf.c" //added
 #include "sched_stoptask.c"
 #ifdef CONFIG_SCHED_DEBUG
 # include "sched_debug.c"
